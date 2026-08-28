@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Faz o site se adaptar ao celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vida Saudável | Blog da Mariana</title>
+
+    <style>
+        /* Configurações gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f5f1f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #76527d, #a47cad);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        .subtitulo {
+            max-width: 700px;
+            margin: 15px auto 0;
+        }
+
+        /* Menu */
+        nav {
+            background-color: #54395b;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e8c9ed;
+        }
+
+        /* Conteúdo principal */
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .introducao {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .introducao h2 {
+            color: #76527d;
+            margin-bottom: 15px;
+        }
+
+        /* Cards das dicas */
+        .dicas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #76527d;
+            margin-bottom: 10px;
+        }
+
+        /* Seção de dicas */
+        .lista-dicas {
+            background-color: #e8dceb;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 35px;
+        }
+
+        .lista-dicas h2 {
+            color: #54395b;
+            margin-bottom: 15px;
+        }
+
+        .lista-dicas ul {
+            padding-left: 25px;
+        }
+
+        .lista-dicas li {
+            margin: 10px 0;
+        }
+
+        /* Frase final */
+        .frase {
+            text-align: center;
+            background-color: #76527d;
+            color: white;
+            padding: 35px 20px;
+            border-radius: 15px;
+            margin: 35px 0;
+        }
+
+        .frase h2 {
+            margin-bottom: 10px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #54395b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* Responsividade para celulares */
+        @media (max-width: 800px) {
+            .dicas {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Cabeçalho do blog -->
+    <header>
+        <h1>🌿 Como Ter uma Vida Saudável</h1>
+
+        <p>Por: Mariana</p>
+
+        <p class="subtitulo">
+            Dicas simples para melhorar sua alimentação, praticar exercícios,
+            cuidar da mente e ter mais qualidade de vida.
+        </p>
+    </header>
+
+    <!-- Menu -->
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#alimentacao">Alimentação</a>
+        <a href="#exercicios">Exercícios</a>
+        <a href="#dicas">Dicas</a>
+    </nav>
+
+    <main>
+
+        <!-- Introdução -->
+        <section class="introducao" id="inicio">
+            <h2>💜 Meu primeiro post</h2>
+
+            <p>
+                Seja bem-vinda ao meu blog! Aqui vou falar sobre hábitos que
+                podem ajudar a melhorar a qualidade de vida e contribuir para
+                uma rotina mais saudável.
+            </p>
+
+            <br>
+
+            <p>
+                Ter uma vida saudável não significa fazer tudo perfeitamente.
+                Pequenas mudanças no dia a dia, como beber mais água, comer
+                alimentos variados, movimentar o corpo e dormir bem, já podem
+                fazer diferença.
+            </p>
+        </section>
+
+        <!-- Cards -->
+        <section class="dicas" id="alimentacao">
+
+            <!-- Alimentação -->
+            <article class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80"
+                    alt="Alimentos saudáveis e variados"
+                >
+
+                <div class="card-content">
+                    <h3>🥗 Alimentação saudável</h3>
+
+                    <p>
+                        Procure ter uma alimentação variada, incluindo frutas,
+                        verduras, legumes, grãos e fontes de proteínas.
+                    </p>
+
+                    <p>
+                        Evite o excesso de alimentos ultraprocessados e tente
+                        manter uma rotina equilibrada.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Exercícios -->
+            <article class="card" id="exercicios">
+                <img
+                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80"
+                    alt="Pessoa praticando exercícios"
+                >
+
+                <div class="card-content">
+                    <h3>🏃 Pratique exercícios</h3>
+
+                    <p>
+                        Movimentar o corpo é importante para a saúde física e
+                        também pode ajudar no bem-estar.
+                    </p>
+
+                    <p>
+                        Caminhada, dança, bicicleta, corrida ou esportes são
+                        algumas opções para incluir movimento na rotina.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Sono -->
+            <article class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=800&q=80"
+                    alt="Pessoa dormindo tranquilamente"
+                >
+
+                <div class="card-content">
+                    <h3>😴 Durma bem</h3>
+
+                    <p>
+                        O descanso também faz parte de uma vida saudável.
+                        Procure manter horários regulares para dormir e acordar.
+                    </p>
+
+                    <p>
+                        Evitar telas antes de dormir pode ajudar a criar uma
+                        rotina de sono mais tranquila.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Dicas práticas -->
+        <section class="lista-dicas" id="dicas">
+
+            <h2>✨ 7 dicas para uma vida mais saudável</h2>
+
+            <ul>
+                <li>💧 Beba água ao longo do dia.</li>
+
+                <li>🍎 Inclua frutas, verduras e legumes nas refeições.</li>
+
+                <li>🚶 Tente movimentar o corpo todos os dias.</li>
+
+                <li>😴 Tenha uma rotina de sono adequada.</li>
+
+                <li>📱 Faça pausas durante o uso de celulares e computadores.</li>
+
+                <li>🧘 Reserve momentos para relaxar e cuidar da mente.</li>
+
+                <li>❤️ Não busque a perfeição: hábitos saudáveis são construídos aos poucos.</li>
+            </ul>
+
+        </section>
+
+        <!-- Frase final -->
+        <section class="frase">
+            <h2>🌸 Cuide de você!</h2>
+
+            <p>
+                Uma vida saudável começa com pequenas escolhas feitas todos
+                os dias. Escolha um hábito para começar hoje!
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2026 - Blog da Mariana | Vida Saudável 🌿</p>
+        <p>Feito com 💜 e dedicação</p>
+    </footer>
+
+</body>
+</html>
